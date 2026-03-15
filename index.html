@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <link rel="stylesheet" href="./src/output.css">
+    <link rel="stylesheet" href="./style.css">
+    
+
+   
+</head>
+<body>
+    <nav class="shadow-lg p-4">
+      <div class="container flex justify-between items-center mx-auto">
+          <div class="flex gap-2 items-center">
+            <h1 class="oswald font-bold text-2xl">WOO</h1>
+             <i class=" text-red-500 animate-bounce fa-solid fa-heart"></i>
+        </div>
+        <div>
+            <ul class="hidden md:flex gap-2 capitalize">
+              <li><a class="inline-block p-3" href="#">Home</a></li>
+              <li><a class="inline-block p-3" href="#">Contact</a></li>
+              <li><a class="inline-block p-3" href="#">Service</a></li>
+              <li><a class="inline-block p-3" href="#">About us</a></li>
+            </ul>
+        </div>
+        <div>
+            <button class="bg-green-400  login">Log in</button>
+        </div>
+        <div>
+            
+        </div>
+      </div>
+
+    </nav>
+    <section class="job mt-3">
+        <div class="container mx-auto md:flex items-center">
+            <div id="title" class=" space-y-2 md:w-[50%] oswald text-xl">
+                <h1>Hello Creator,</h1>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Natus nesciunt earum provident!</p>
+                <button class="bg-green-400 go_fast roboto text-sm px-3 py-2 hover:px-[50px] hover:py-4 hover:rounded-[50px] text-white font-extralight cursor-pointer ">Go Fast</button>
+            </div>
+            <div id="photo" class=" md:w-[50%]">
+                <img class="w-full h-[300px] object-cover bg-center" src="./image/work.jpg" alt="">
+            </div>
+        </div>
+
+
+    </section>
+    <!-- offer pop-up -->
+     <div class="shadow-lg offer w-[340px] h-[240px] md:w-[680px] md:h-[480px]  fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-red-400 flex items-center justify-between p-4 ">
+        <div class="space-y-3">
+          <h1 class="oswald text-justify font-bold  text-sm md:text-xl lg:text-2xl text-white">Welcome to WOO <i class=" text-red-500 fa-solid fa-heart"></i></h1>
+          <p class="nunito text-sm md:text-xl lg:text-2xl">Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+          <p>If problem , Contact us <a href="" class="underline text-blue-500">mahmusmashrur0@gmail.com</a>
+        </p>
+        <button class="bg-pink-300 font-bold roboto text-white px-3 text-sm md:text-xl lg:text-2xl py-2 cursor-pointer">Contact us</button>
+
+        </div>
+        <img class="w-[50px] h-[50px] md:w-[170px] md:h-[170px] rounded-full object-cover" src="./image/customer_service.jpg" alt="">
+        <div class="absolute top-2 right-2 cancel">
+        <i class="fa-solid md:text-[60px] text-white fa-circle-xmark"></i>
+     </div>
+
+     </div>
+     <!-- login pop-up -->
+      <div class="login-pop bg-gray-500 rounded-xl  fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px]  md:w-[600px]  p-5">
+        <form action="" class="space-y-5">
+            <div>
+                <label for="">Email:</label><br>
+                <input class="border-2 w-full px-2 py-3 focus:outline-none bg-white" type="text" placeholder="Email Address">
+            </div>
+              <div>
+                <label for="">Password:</label><br>
+                <input class="border-2 w-full px-2 py-3 focus:outline-none bg-white" type="text" placeholder="Password">
+            </div>
+            <p>Nothing have an account? click <a class="underline text-blue-400" href="">Create Account</a></p>
+            <input type="submit" class="text-white nanito capitalize p-5 bg-green-300 w-full" value="Submit">
+        </form>
+
+        <div class="absolute top-0 right-1 md:-top-5 md:right-2 log_cancel">
+        <i class="fa-solid text[30px] md:text-[60px] text-white fa-circle-xmark"></i>
+     </div>
+      
+      </div>
+     
+      <div class="">
+        <div class="container">
+            <div class="content p-3">
+                <h1 class="text-xl font-bold text-center">Let's Build our system</h1>
+            </div>
+
+            <!-- content card -->
+             <div class="cards">
+                
+                
+             </div>
+             <div class="text-center mb-2">
+                <button  onclick="showMore()" class="bg-black text-white px-3 py-2 bbutton">See More</button>
+             </div>
+            
+        </div>
+
+      </div>
+     
+    <script src="https://kit.fontawesome.com/3f9f674f2d.js" crossorigin="anonymous"></script>
+    <script src="./app.js"></script>
+</body>
+</html>

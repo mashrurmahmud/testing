@@ -1,0 +1,23 @@
+
+.login{
+    padding: 15px 50px;
+    border-radius: 50px;
+}
+
+
+/* @media  screen  (min-width:0px) and (max-width:600px) {
+    .container{
+
+    }
+    
+} */
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+.content{
+    text-align: center;
+    
+}

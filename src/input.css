@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+body{
+    height: 100vh;
+    position: relative;
+    
+    
+}
+
+body.new_element::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: gray;
+    opacity: 0.5;
+ 
+    z-index: -1; 
+    transition: 0.2s ease-in-out;
+}
+
+.login-pop{
+    visibility: hidden;
+    transition: 0.2s ease-in-out;
+}
+
+.login-pop.show{
+    visibility: visible;
+}
+
+
+.oswald{
+    font-family: "Oswald", sans-serif;
+}
+
+
+.roboto{
+    font-family: "Roboto", sans-serif;
+
+}
+.nunito{
+    font-family: "Nunito", sans-serif;
+}
+
+.cancel{
+    cursor: pointer;
+    
+}
+.go_fast{
+   
+    animation-name: mash;
+    animation-duration: 2s;
+    animation-timing-function: linear;
+    animation-delay: 0.5s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate-reverse;
+}
+
+/* .offer{
+    visibility: hidden;
+    opacity: 0;
+} */
+
+.offer{
+    transition: 0.2s ease-in-out;
+    visibility: hidden;
+}
+.offer.hide{
+    visibility: hidden;
+    opacity: 0;
+
+}
+
+.offer.show{
+    visibility: visible;
+    opacity: 1;
+}
+
+::placeholder{
+    font-family: "Nunito", sans-serif;
+    
+}
+
+.login-pop{
+    /* visibility: hidden; */
+    z-index: 30;
+
+    
+}
+
+@keyframes mash {
+    0%{
+        transform: scale(1);
+    }
+    100%{
+        transform: scale(1.2);
+    }
+
+    
+}
+
